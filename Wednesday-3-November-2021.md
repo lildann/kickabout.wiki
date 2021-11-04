@@ -1,0 +1,9 @@
+# Wednesday 2 November 2021
+
+Day 2...or day 3, not sure as I had completely forgotten I was writing this today as I thought it was Thursday, never mind, I will try my best to remember what happened. <br>
+<br>
+The day started as normal, Daniel who was the scrum master would do a round of check-ins, generally positive mood after a long day of planning the day before, looking forward to starting some actual coding. The aim of the end of today was to finish our MVP (😂). <br>
+<br>
+The majority of the day we decided against splitting into pairs, firstly, we have a small group anyway so it did not make sense at this stage, and secondly, with the Job Hunting workshop between 14:00-15:00 and a meeting with Alex (our coach) from 16:00 to roughly 16:45 would not give us a concrete section of the day to work as pairs without being interrupted.<br>
+<br>
+Initially, we began setting up Heroku, which had a lot of issues but we managed to start it which ensured that we do not have to worry so much about it later down the line. The team then collaborated on using Devise which is a fantastic gem. It does a lot of the work for you, such as authentication and sign-up and sign-in forms. After lunch and workshops - the team worked together to create the User and Games databases, we made great progress up until we were faced with a blocker. Fortunately, we had a meeting with Alex to discuss how we are feeling, how the MVP was going. We had made great progress with our planning and built some strong foundations for the project but other than sign-up, log-in and database set-up we were off schedule for our MVP.
